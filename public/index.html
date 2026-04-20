@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rideau Canal Skateway - Live Monitoring</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Rideau Canal Skateway Monitoring</h1>
+        <p class="subtitle">Real-time Ice Condition Monitoring System</p>
+        <div id="system-status" class="system-status">
+            <span class="status-label">System Status:</span>
+            <span id="overall-status" class="status-badge">Loading...</span>
+            <span id="last-updated" class="last-updated"></span>
+        </div>
+    </header>
+
+    <main>
+        <section class="cards-container" id="location-cards">
+            <!-- Cards will be populated by JavaScript -->
+            <div class="loading">Loading sensor data...</div>
+        </section>
+
+        <section class="charts-section">
+            <h2>Historical Trends (Last Hour)</h2>
+            <div class="charts-container">
+                <div class="chart-box">
+                    <h3>Ice Thickness (cm)</h3>
+                    <canvas id="iceChart"></canvas>
+                </div>
+                <div class="chart-box">
+                    <h3>Surface Temperature (°C)</h3>
+                    <canvas id="tempChart"></canvas>
+                </div>
+                <div class="chart-box">
+                    <h3>Snow Accumulation (cm)</h3>
+                    <canvas id="snowChart"></canvas>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>CST8916 - Remote Data and Real-time Applications | Rideau Canal Skateway Monitoring System</p>
+        <p>Auto-refreshes every 30 seconds</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
